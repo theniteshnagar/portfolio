@@ -2,159 +2,1081 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="language" content="en" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="language" content="en">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
-    <!-- Seo -->
-    <title>Nitesh.</title>
-    <meta name="description"
-        content="Nitesh. - Full Stack Developer. I Build clean, fast web apps and ERP solutions. View about, skills, work, and contact." />
-    <meta name="keywords"
-        content="Nitesh, Nitesh Nagar, Portfolio, Nitesh Portfolio, Nitesh Nagar Portfolio, Minimal Portfolio, Minimal Portfolio Website, Full Stack Developer, Web Developer, ERP, MERN, JavaScript Developer" />
-    <meta name="robots" content="index, follow" />
-    <meta name="author" content="Nitesh" />
+  <!-- Prevent theme flash: respect saved preference or auto-detect system -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('nitesh-theme') || 'system';
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var resolved = saved === 'system' ? (prefersDark ? 'dark' : 'light') : saved;
+        root.setAttribute('data-theme', resolved);
+        root.setAttribute('data-theme-pref', saved);
+      } catch (e) {
+        root.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
 
-    <!-- Google -->
-    <link rel="canonical" href="https://theniteshnagar.github.io/portfolio/" />
+  <!-- SEO -->
+  <title>Nitesh Nagar — Full-Stack Developer</title>
+  <meta name="description"
+    content="Nitesh Nagar — Full-Stack Developer building fast web apps, cross-platform mobile tools, and production ERP systems. Explore selected work, GitHub projects, skills, and contact.">
+  <meta name="keywords"
+    content="Nitesh, Nitesh Nagar, Portfolio, Full Stack Developer, MERN, Next.js, React Native, Expo, TypeScript, ERP Developer, Jodhpur, Web Developer">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Nitesh Nagar">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f6f4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050505">
 
-    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://theniteshnagar.github.io/portfolio/">
-    <meta property="og:title" content="Nitesh.">
-    <meta property="og:description"
-        content="Nitesh. - Full Stack Developer. I Build clean, fast web apps and ERP solutions. View about, skills, work, and contact.">
-    <meta property="og:image" content="https://theniteshnagar.github.io/portfolio/assets/og-image.png">
-    <meta property="og:image:secure_url" content="https://theniteshnagar.github.io/portfolio/assets/og-image.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+  <!-- Canonical -->
+  <link rel="canonical" href="https://theniteshnagar.github.io/portfolio/">
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://theniteshnagar.github.io/portfolio/">
-    <meta name="twitter:title" content="Nitesh.">
-    <meta name="twitter:description"
-        content="Nitesh. - Full Stack Developer. I Build clean, fast web apps and ERP solutions. View about, skills, work, and contact.">
-    <meta name="twitter:image" content="https://theniteshnagar.github.io/portfolio/assets/og-image.png">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://theniteshnagar.github.io/portfolio/">
+  <meta property="og:title" content="Nitesh Nagar — Full-Stack Developer">
+  <meta property="og:description"
+    content="Full-Stack Developer building fast web apps, cross-platform mobile tools, and production ERP systems.">
+  <meta property="og:image" content="https://theniteshnagar.github.io/portfolio/assets/og-image.png">
+  <meta property="og:image:secure_url" content="https://theniteshnagar.github.io/portfolio/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
-    <!-- Structure Data ( JSON-LD ) -->
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Nitesh Nagar",
-            "url": "https://theniteshnagar.github.io/portfolio/",
-            "sameAs": [
-                "https://github.com/TheNiteshNagar",
-                "https://instagram.com/TheNiteshNagar",
-                "https://linkedin.com/in/TheNiteshNagar",
-                "https://www.youtube.com/@TheNiteshNagar"
-            ]
-        }
-    </script>
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://theniteshnagar.github.io/portfolio/">
+  <meta name="twitter:title" content="Nitesh Nagar — Full-Stack Developer">
+  <meta name="twitter:description"
+    content="Full-Stack Developer building fast web apps, cross-platform mobile tools, and production ERP systems.">
+  <meta name="twitter:image" content="https://theniteshnagar.github.io/portfolio/assets/og-image.png">
 
-    <!-- Favicon -->
-    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nitesh Nagar",
+      "jobTitle": "Full-Stack Developer",
+      "url": "https://theniteshnagar.github.io/portfolio/",
+      "email": "mailto:theniteshnagar@yahoo.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jodhpur",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/theniteshnagar",
+        "https://www.linkedin.com/in/theniteshnagar",
+        "https://x.com/TheNiteshNagar",
+        "https://www.youtube.com/@TheNiteshNagar",
+        "https://instagram.com/TheNiteshNagar"
+      ]
+    }
+  </script>
 
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="style.css">
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <a href="#hero">Nitesh.</a>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Monochrome Lighting & Film Grain (gives frosted glass true depth) -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a href="#hero" class="brand" aria-label="Nitesh Nagar Home">Nitesh<span class="hero-title-dot">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <!-- 3-Way Segmented Theme Switcher: System / Light / Dark -->
+        <div class="theme-switcher" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-value="system" aria-pressed="true"
+            title="Auto (System)" aria-label="Use system theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="light" aria-pressed="false" title="Light mode"
+            aria-label="Use light theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="dark" aria-pressed="false" title="Dark mode"
+            aria-label="Use dark theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer"
+          aria-label="Toggle navigation menu">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 8h16M4 16h16" />
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Glass Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
+      <ul class="mobile-nav-list">
+        <li>
+          <a href="#work" class="mobile-nav-link">
+            <span>Work</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="mobile-nav-link">
+            <span>About</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="#skills" class="mobile-nav-link">
+            <span>Skills</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="mobile-nav-link">
+            <span>Contact</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+
+      <div class="mobile-drawer-footer">
+        <span class="mobile-theme-label">Appearance</span>
+        <div class="theme-switcher" role="group" aria-label="Color theme mobile">
+          <button type="button" class="theme-btn" data-theme-value="system" aria-pressed="true"
+            title="Auto (System)" aria-label="Use system theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="light" aria-pressed="false" title="Light mode"
+            aria-label="Use light theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="dark" aria-pressed="false" title="Dark mode"
+            aria-label="Use dark theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-meta reveal">
+          <span>Full-Stack Developer</span>
+          <span class="hero-meta-divider" aria-hidden="true"></span>
+          <span>Jodhpur, India</span>
+          <span class="hero-meta-divider" aria-hidden="true"></span>
+          <span>Available for Freelance</span>
+        </div>
+
+        <h1 class="hero-title reveal">Nitesh Nagar<span class="hero-title-dot">.</span></h1>
+
+        <p class="hero-summary reveal">
+          Engineering useful web applications, cross-platform mobile apps, and production ERP systems with precision and
+          simplicity. Focused on Next.js, MERN, TypeScript, and React Native.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-primary" id="heroWorkBtn">
+            <span>View Selected Work</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="assets/nitesh-resume.pdf" download="Nitesh-Nagar-Resume.pdf" class="btn btn-glass"
+            id="heroResumeBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download Resume</span>
+          </a>
+          <a href="https://github.com/theniteshnagar" target="_blank" rel="noopener noreferrer" class="btn btn-glass"
+            id="heroGithubBtn" aria-label="Visit Nitesh Nagar on GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </div>
+
+        <div class="hero-stats glass-surface reveal" aria-label="Highlights">
+          <div class="stat-item">
+            <span class="stat-value">13</span>
+            <span class="stat-label">Public GitHub Repos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">2 ERPs</span>
+            <span class="stat-label">Production Client Systems</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">3+ Yrs</span>
+            <span class="stat-label">Full-Stack Building</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">MERN / RN</span>
+            <span class="stat-label">Web &amp; Mobile Stack</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Projects -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="work-top">
+          <div class="section-header reveal">
+            <span class="section-label">Selected Work &amp; Open Source</span>
+            <h2 class="section-title">Things I've built.</h2>
+            <p class="section-subtitle">
+              From client ERP platforms to my latest GitHub builds across mobile, full-stack web, interactive UI, and
+              C++ data structures. Click any project for details.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="featured" aria-pressed="false">Featured</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Apps</button>
+            <button type="button" class="filter-btn" data-filter="dsa" aria-pressed="false">DSA</button>
+          </div>
+        </div>
+
+        <!-- Featured Flagship Projects -->
+        <div class="featured-grid" id="featuredGrid">
+
+          <!-- Tasker (Latest GitHub Mobile App — Dec 2026) -->
+          <article class="project-card glass-surface spotlight reveal" data-category="featured mobile"
+            data-project="tasker" tabindex="0" role="button" aria-label="View details for Tasker mobile app">
+            <div class="project-preview">
+              <span class="project-preview-badge">Mobile · Latest</span>
+              <span class="project-preview-year">Dec 2026</span>
+              <div class="mock-phone" aria-hidden="true">
+                <div class="mock-notch"></div>
+                <div class="mock-task">
+                  <span class="mock-check done"></span>
+                  <span class="mock-bar dim"></span>
+                </div>
+                <div class="mock-task">
+                  <span class="mock-check"></span>
+                  <span class="mock-bar strong"></span>
+                </div>
+                <div class="mock-task">
+                  <span class="mock-check"></span>
+                  <span class="mock-bar"></span>
+                </div>
+              </div>
             </div>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="hero">
-            <h1>Nitesh.</h1>
-        </section>
-
-        <section id="about" class="details">
-            <h1>About</h1>
-            <div class="paragraph">
-                <p>I'm <strong><i>Full-Stack Developer</i></strong> & BCA graduate with 3+ years of intensive self-paced
-                    learning
-                    in MERN stack and recent professional freelancing experience. </p>
-                <br>
-                <p>Successfully delivered complex ERP solutions including POS and Inventory systems.</p>
-                <br>
-                <p>Passionate about writing clean code and solving real-world business problems.</p>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Tasker</h3>
+                <span class="project-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </span>
+              </div>
+              <p class="project-desc">
+                Cross-platform Todo app for Android and iOS built with Expo, React Native, and TypeScript. Features
+                inline editing, completion tracking, persistent AsyncStorage, and native glass-effect readiness.
+              </p>
+              <div class="project-tags">
+                <span class="tag">React Native</span>
+                <span class="tag">Expo 58</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">AsyncStorage</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/theniteshnagar/tasker" target="_blank" rel="noopener noreferrer"
+                  class="inline-link" data-stop-modal>
+                  <span>GitHub Repo</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+                <span class="inline-link muted">Android &amp; iOS</span>
+              </div>
             </div>
-            <a href="assets/nitesh-resume.pdf" download="Nitesh-Resume">Download Resume</a>
-        </section>
+          </article>
 
-        <section id="skills" class="details">
-            <h1>Skills</h1>
-            <div class="paragraph">
-                <h2>Frontend</h2>
-                <p>HTML5, CSS3, Javascript, Bootstrap, Tailwind CSS, React.js</p>
-                <br>
-                <h2>Backend</h2>
-                <p>Node.js, Express.js</p>
-                <br>
-                <h2>Databases</h2>
-                <p>MongoDB, MySQL</p>
-                <br>
-                <h2>Tools</h2>
-                <p>Git & GitHub, Linux</p>
+          <!-- Resumer (Latest Full-Stack MERN — Oct 2026) -->
+          <article class="project-card glass-surface spotlight reveal" data-category="featured fullstack"
+            data-project="resumer" tabindex="0" role="button" aria-label="View details for Resumer resume builder">
+            <div class="project-preview">
+              <span class="project-preview-badge">Full-Stack · MERN</span>
+              <span class="project-preview-year">Oct 2026</span>
+              <div class="mock-sheet" aria-hidden="true">
+                <div class="mock-col">
+                  <div class="mock-avatar"></div>
+                  <div class="mock-bar strong"></div>
+                  <div class="mock-bar dim"></div>
+                  <div class="mock-rule"></div>
+                  <div class="mock-bar"></div>
+                  <div class="mock-bar dim"></div>
+                </div>
+                <div class="mock-col">
+                  <div class="mock-bar strong" style="width: 72%"></div>
+                  <div class="mock-bar dim"></div>
+                  <div class="mock-rule"></div>
+                  <div class="mock-bar" style="width: 85%"></div>
+                  <div class="mock-bar dim" style="width: 65%"></div>
+                  <div class="mock-bar" style="width: 90%"></div>
+                  <div class="mock-bar dim" style="width: 55%"></div>
+                </div>
+              </div>
             </div>
-        </section>
-
-        <section id="work" class="details">
-            <h1>Work</h1>
-            <div class="paragraph">
-                <h2>Anime Wallpaper</h2>
-                <p>Random anime wallpapers featuring waifus, husbandos, nekos & kitsunes.</p>
-                <br>
-                <h2>Lofi Clock</h2>
-                <p>A simple, minimal digital clock with a cozy lofi aesthetic.</p>
-                <br>
-                <h2>UWU Calculator</h2>
-                <p>Playful, minimal calculator with light/dark themes, fullscreen, and a tiny UWU sound.</p>
-                <br>
-                <h2>Guess Me</h2>
-                <p>A sleek, interactive number guessing game built with vanilla HTML, CSS, and JavaScript.</p>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Resumer</h3>
+                <span class="project-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </span>
+              </div>
+              <p class="project-desc">
+                MERN resume builder with JWT auth, bcrypt security, ownership-scoped CRUD, dynamic profession layouts
+                (Engineer, Teacher, Doctor, Developer), and live print/PDF preview.
+              </p>
+              <div class="project-tags">
+                <span class="tag">React 19</span>
+                <span class="tag">Express 5</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">JWT Auth</span>
+              </div>
+              <div class="project-links">
+                <a href="https://theniteshnagar.github.io/resumer/" target="_blank" rel="noopener noreferrer"
+                  class="inline-link" data-stop-modal>
+                  <span>Live Demo</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+                <a href="https://github.com/theniteshnagar/resumer" target="_blank" rel="noopener noreferrer"
+                  class="inline-link muted" data-stop-modal>
+                  <span>Source Code</span>
+                </a>
+              </div>
             </div>
-        </section>
+          </article>
 
-        <section id="contact" class="details">
-            <h1>Contact</h1>
-            <div class="paragraph">
-                <h2>Code At</h2>
-                <a href="https://github.com/TheNiteshNagar">GitHub</a>
-                <br><br>
-
-                <h2>Watch Me</h2>
-                <a href="https://www.youtube.com/@TheNiteshNagar">YouTube</a>
-                <br><br>
-
-                <h2>Social Media</h2>
-                <a href="https://instagram.com/TheNiteshNagar">Instagram</a>
-                <br>
-
-                <a href="https://linkedin.com/in/TheNiteshNagar">LinkedIn</a>
-                <br><br>
-
-                <h2>Send Me an Email</h2>
-                <a
-                    href="mailto:theniteshnagar@yahoo.com?subject=Portfolio%20Contact&body=Hi%20Nitesh%2C%0A%0A">Email</a>
+          <!-- Tiles Inventory (Client ERP from Resume) -->
+          <article class="project-card glass-surface spotlight reveal" data-category="featured fullstack"
+            data-project="tiles-inventory" tabindex="0" role="button"
+            aria-label="View details for Tiles Inventory ERP">
+            <div class="project-preview">
+              <span class="project-preview-badge">Client ERP</span>
+              <span class="project-preview-year">2026</span>
+              <div class="mock-tiles" aria-hidden="true">
+                <div class="mock-tile-grid">
+                  <div class="mock-tile filled"></div>
+                  <div class="mock-tile mid"></div>
+                  <div class="mock-tile"></div>
+                  <div class="mock-tile mid"></div>
+                  <div class="mock-tile"></div>
+                  <div class="mock-tile filled"></div>
+                  <div class="mock-tile mid"></div>
+                  <div class="mock-tile"></div>
+                </div>
+                <div class="mock-tile-meta">
+                  <div class="mock-bar strong" style="width: 48%"></div>
+                  <div class="mock-bar dim" style="width: 24%"></div>
+                </div>
+              </div>
             </div>
-            <footer>
-                <p>&copy; 2026 Nitesh. All rights reserved.</p>
-            </footer>
-        </section>
-    </main>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">Tiles Inventory</h3>
+                <span class="project-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </span>
+              </div>
+              <p class="project-desc">
+                Production inventory management ERP built for tiles showrooms and retailers — product catalog, purchase
+                &amp; sales orders, stock tracking, and reports with server-side pagination and filtering.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">MERN</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Prisma</span>
+              </div>
+              <div class="project-links">
+                <span class="inline-link muted">Private Client System</span>
+                <span class="inline-link">Case Overview →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- DSR Pro (Client ERP from Resume) -->
+          <article class="project-card glass-surface spotlight reveal" data-category="featured fullstack"
+            data-project="dsr-pro" tabindex="0" role="button" aria-label="View details for DSR Pro ERP">
+            <div class="project-preview">
+              <span class="project-preview-badge">POS ERP</span>
+              <span class="project-preview-year">2026</span>
+              <div class="mock-ledger" aria-hidden="true">
+                <div class="mock-chart">
+                  <span style="height: 36%"></span>
+                  <span style="height: 62%"></span>
+                  <span style="height: 48%"></span>
+                  <span class="peak" style="height: 92%"></span>
+                  <span style="height: 68%"></span>
+                  <span style="height: 80%"></span>
+                </div>
+                <div class="mock-tile-meta">
+                  <div class="mock-bar strong" style="width: 42%"></div>
+                  <div class="mock-bar dim" style="width: 30%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3 class="project-title">DSR Pro</h3>
+                <span class="project-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </span>
+              </div>
+              <p class="project-desc">
+                Full-stack POS Machine ERP engineered to streamline daily sales receipts, payments, POS machine
+                reconciliation, and automated financial reporting workflows.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Prisma</span>
+              </div>
+              <div class="project-links">
+                <span class="inline-link muted">Private Client System</span>
+                <span class="inline-link">Case Overview →</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Archive / Latest GitHub Experiments & Practicals -->
+        <div class="archive-header reveal" id="archiveHeader">
+          <h3 class="archive-title">More on GitHub</h3>
+          <span class="archive-count" id="archiveCount">8 projects</span>
+        </div>
+
+        <div class="archive-grid" id="archiveGrid">
+          <article class="archive-card glass-surface spotlight reveal" data-category="dsa" data-project="dsa-mca1"
+            tabindex="0" role="button" aria-label="View details for DSA Using C++">
+            <div class="archive-card-top">
+              <span class="archive-lang">C++17 · Dec 2026</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">DSA Using C++</h4>
+            <p class="archive-card-desc">
+              MCA I practical assignments covering searching, simple &amp; advanced sorting, linked lists, stacks,
+              queues, BSTs, and tree traversals.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://github.com/theniteshnagar/dsa-mca1" target="_blank" rel="noopener noreferrer"
+                class="inline-link" data-stop-modal>Repo ↗</a>
+              <span class="archive-lang">10 programs</span>
+            </div>
+          </article>
+
+          <article class="archive-card glass-surface spotlight reveal" data-category="web" data-project="wallpapers"
+            tabindex="0" role="button" aria-label="View details for Anime Wallpapers">
+            <div class="archive-card-top">
+              <span class="archive-lang">JavaScript · API</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">Anime Wallpapers</h4>
+            <p class="archive-card-desc">
+              Random high-res anime wallpapers via nekos.best API with smart preloading, one-click download, keyboard
+              shortcuts, and fullscreen viewing.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://theniteshnagar.github.io/wallpapers/" target="_blank" rel="noopener noreferrer"
+                class="inline-link" data-stop-modal>Live ↗</a>
+              <a href="https://github.com/theniteshnagar/wallpapers" target="_blank" rel="noopener noreferrer"
+                class="inline-link muted" data-stop-modal>Code</a>
+            </div>
+          </article>
+
+          <article class="archive-card glass-surface spotlight reveal" data-category="web" data-project="calculator"
+            tabindex="0" role="button" aria-label="View details for UWU Calculator">
+            <div class="archive-card-top">
+              <span class="archive-lang">JavaScript · UI</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">UWU Calculator</h4>
+            <p class="archive-card-desc">
+              Minimal calculator with light/dark theme persistence, cursor-aware mid-expression editing, result reuse,
+              fullscreen, and a playful sound cue.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://theniteshnagar.github.io/calculator/" target="_blank" rel="noopener noreferrer"
+                class="inline-link" data-stop-modal>Live ↗</a>
+              <a href="https://github.com/theniteshnagar/calculator" target="_blank" rel="noopener noreferrer"
+                class="inline-link muted" data-stop-modal>Code</a>
+            </div>
+          </article>
+
+          <article class="archive-card glass-surface spotlight reveal" data-category="web" data-project="dictionary"
+            tabindex="0" role="button" aria-label="View details for English Dictionary">
+            <div class="archive-card-top">
+              <span class="archive-lang">HTML · CSS · JS</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">English Dictionary</h4>
+            <p class="archive-card-desc">
+              Fast, distraction-free English dictionary lookup web app designed for clarity and quick reading on any
+              screen size.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://theniteshnagar.github.io/dictionary/" target="_blank" rel="noopener noreferrer"
+                class="inline-link" data-stop-modal>Live ↗</a>
+              <a href="https://github.com/theniteshnagar/dictionary" target="_blank" rel="noopener noreferrer"
+                class="inline-link muted" data-stop-modal>Code</a>
+            </div>
+          </article>
+
+          <article class="archive-card glass-surface spotlight reveal" data-category="web" data-project="number-guess"
+            tabindex="0" role="button" aria-label="View details for Guess Me">
+            <div class="archive-card-top">
+              <span class="archive-lang">JavaScript · Game</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">Guess Me</h4>
+            <p class="archive-card-desc">
+              Sleek 1–100 number guessing game with 10-attempt challenge mode, smart directional hints, sound effects,
+              and dark/light theme support.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://theniteshnagar.github.io/guess-the-number-game/" target="_blank"
+                rel="noopener noreferrer" class="inline-link" data-stop-modal>Live ↗</a>
+              <a href="https://github.com/theniteshnagar/number-guess" target="_blank" rel="noopener noreferrer"
+                class="inline-link muted" data-stop-modal>Code</a>
+            </div>
+          </article>
+
+          <article class="archive-card glass-surface spotlight reveal" data-category="web" data-project="lofi"
+            tabindex="0" role="button" aria-label="View details for Lofi Clock">
+            <div class="archive-card-top">
+              <span class="archive-lang">JavaScript · Minimal</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">Lofi Clock</h4>
+            <p class="archive-card-desc">
+              Cozy minimal digital clock crafted for calm focus sessions and distraction-free desk setups.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://theniteshnagar.github.io/lofi/" target="_blank" rel="noopener noreferrer"
+                class="inline-link" data-stop-modal>Live ↗</a>
+              <a href="https://github.com/theniteshnagar/lofi" target="_blank" rel="noopener noreferrer"
+                class="inline-link muted" data-stop-modal>Code</a>
+            </div>
+          </article>
+
+          <article class="archive-card glass-surface spotlight reveal" data-category="web" data-project="clock"
+            tabindex="0" role="button" aria-label="View details for Analog Clock">
+            <div class="archive-card-top">
+              <span class="archive-lang">CSS · Animation</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">Analog Clock</h4>
+            <p class="archive-card-desc">
+              Real-time analog and digital timepiece powered by pure CSS styling, smooth hand rotation, and
+              click-anywhere fullscreen mode.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://theniteshnagar.github.io/clock/" target="_blank" rel="noopener noreferrer"
+                class="inline-link" data-stop-modal>Live ↗</a>
+              <a href="https://github.com/theniteshnagar/clock" target="_blank" rel="noopener noreferrer"
+                class="inline-link muted" data-stop-modal>Code</a>
+            </div>
+          </article>
+
+          <article class="archive-card glass-surface spotlight reveal" data-category="web" data-project="drum"
+            tabindex="0" role="button" aria-label="View details for Drum Kit">
+            <div class="archive-card-top">
+              <span class="archive-lang">JavaScript · Audio</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </div>
+            <h4 class="archive-card-title">Drum Kit</h4>
+            <p class="archive-card-desc">
+              Interactive browser drum kit with clickable pads, responsive keyboard triggers (A–L, ;), lit feedback,
+              and a hidden sound easter egg.
+            </p>
+            <div class="archive-card-footer">
+              <a href="https://theniteshnagar.github.io/drum/" target="_blank" rel="noopener noreferrer"
+                class="inline-link" data-stop-modal>Live ↗</a>
+              <a href="https://github.com/theniteshnagar/drum" target="_blank" rel="noopener noreferrer"
+                class="inline-link muted" data-stop-modal>Code</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="archive-empty glass-surface" id="archiveEmpty">
+          No projects match this filter right now.
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Experience -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">About</span>
+          <h2 class="section-title">Built on clarity &amp; utility.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-surface spotlight reveal">
+            <p>
+              I'm <strong>Nitesh Nagar</strong>, a <strong>Full-Stack Developer</strong> and BCA graduate based in
+              Jodhpur, India, with 3+ years of focused building across the MERN stack, Next.js, and modern mobile
+              tooling.
+            </p>
+            <p>
+              I believe code is a practical tool for solving real business problems. Whether shipping a multi-module
+              <strong>POS &amp; Inventory ERP</strong> for clients or crafting a minimal cross-platform utility app on
+              GitHub, I prioritize clean architecture, fast interfaces, and thoughtful user experience.
+            </p>
+            <p>
+              Currently, I'm freelancing remotely on full-stack web solutions while strengthening computer science
+              fundamentals through C++ data structures and algorithms.
+            </p>
+            <div class="about-actions">
+              <a href="assets/nitesh-resume.pdf" download="Nitesh-Nagar-Resume.pdf" class="btn btn-primary btn-sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a href="#contact" class="btn btn-glass btn-sm">Get in Touch</a>
+            </div>
+          </div>
+
+          <div class="timeline-card glass-surface spotlight reveal">
+            <h3 class="timeline-heading">Experience &amp; Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">01/2026 — Present</div>
+                <h4 class="timeline-role">Full-Stack Web Developer (Freelance)</h4>
+                <div class="timeline-org">Self-Employed · Jodhpur, India (Remote)</div>
+                <p class="timeline-desc">
+                  Built and delivered a full-stack POS Machine ERP (DSR Pro) and a Tiles Inventory System using Next.js,
+                  MERN stack, and MongoDB with Prisma.
+                </p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-date">04/2023 — 04/2025</div>
+                <h4 class="timeline-role">Bachelor of Computer Application (BCA)</h4>
+                <div class="timeline-org">Aishwarya College · Jodhpur</div>
+                <p class="timeline-desc">
+                  Built a strong foundation in programming, web technologies, databases, and software engineering
+                  alongside 3+ years of self-directed full-stack practice.
+                </p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-date">2026 — Ongoing</div>
+                <h4 class="timeline-role">Mobile, Full-Stack &amp; DSA Practice</h4>
+                <div class="timeline-org">Open Source · GitHub</div>
+                <p class="timeline-desc">
+                  Actively shipping React Native / Expo apps (Tasker), full-stack MERN tools (Resumer), and C++17 data
+                  structures &amp; algorithms practicals.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills / Tech Stack -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Capabilities</span>
+          <h2 class="section-title">Core stack &amp; tools.</h2>
+          <p class="section-subtitle">
+            Technologies I use daily to move products from initial architecture to polished, responsive deployment.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group glass-surface spotlight reveal">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Frontend</h3>
+              <span class="skill-group-index">01</span>
+            </div>
+            <div class="skill-list">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">TypeScript</span>
+              <span class="skill-pill">React.js</span>
+              <span class="skill-pill">Next.js</span>
+              <span class="skill-pill">Tailwind CSS</span>
+              <span class="skill-pill">Bootstrap</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-surface spotlight reveal">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Backend</h3>
+              <span class="skill-group-index">02</span>
+            </div>
+            <div class="skill-list">
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">Express.js</span>
+              <span class="skill-pill">REST APIs</span>
+              <span class="skill-pill">JWT Auth</span>
+              <span class="skill-pill">Prisma</span>
+              <span class="skill-pill">Mongoose</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-surface spotlight reveal">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Mobile &amp; Data</h3>
+              <span class="skill-group-index">03</span>
+            </div>
+            <div class="skill-list">
+              <span class="skill-pill">React Native</span>
+              <span class="skill-pill">Expo</span>
+              <span class="skill-pill">AsyncStorage</span>
+              <span class="skill-pill">MongoDB</span>
+              <span class="skill-pill">PostgreSQL</span>
+              <span class="skill-pill">MySQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-surface spotlight reveal">
+            <div class="skill-group-head">
+              <h3 class="skill-group-title">Core &amp; Tools</h3>
+              <span class="skill-group-index">04</span>
+            </div>
+            <div class="skill-list">
+              <span class="skill-pill">C++ (DSA)</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">Git &amp; GitHub</span>
+              <span class="skill-pill">Linux</span>
+              <span class="skill-pill">Vite</span>
+              <span class="skill-pill">GitHub Pages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-shell glass-surface spotlight reveal">
+          <div class="contact-copy">
+            <span class="section-label">Contact</span>
+            <h2 class="contact-title">Let's build something useful.</h2>
+            <p class="contact-desc">
+              Open for freelance full-stack web apps, custom ERP &amp; inventory solutions, mobile builds, and
+              meaningful developer collaborations.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:theniteshnagar@yahoo.com?subject=Portfolio%20Contact&body=Hi%20Nitesh%2C%0A%0A"
+                class="btn btn-primary" id="emailBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                <span>Send Email</span>
+              </a>
+              <button type="button" class="btn btn-glass" id="copyEmailBtn" data-email="theniteshnagar@yahoo.com">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span>Copy Email</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="social-list" aria-label="Social links">
+            <a href="https://github.com/theniteshnagar" target="_blank" rel="noopener noreferrer" class="social-row">
+              <span class="social-left">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </span>
+              <span class="social-right">
+                <span class="social-handle">@theniteshnagar</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/theniteshnagar" target="_blank" rel="noopener noreferrer"
+              class="social-row">
+              <span class="social-left">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span>LinkedIn</span>
+              </span>
+              <span class="social-right">
+                <span class="social-handle">in/theniteshnagar</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="https://x.com/TheNiteshNagar" target="_blank" rel="noopener noreferrer" class="social-row">
+              <span class="social-left">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117Z" />
+                </svg>
+                <span>X (Twitter)</span>
+              </span>
+              <span class="social-right">
+                <span class="social-handle">@TheNiteshNagar</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="https://www.youtube.com/@TheNiteshNagar" target="_blank" rel="noopener noreferrer"
+              class="social-row">
+              <span class="social-left">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                  <path d="m10 15 5-3-5-3v6Z" />
+                </svg>
+                <span>YouTube</span>
+              </span>
+              <span class="social-right">
+                <span class="social-handle">@TheNiteshNagar</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="https://instagram.com/TheNiteshNagar" target="_blank" rel="noopener noreferrer" class="social-row">
+              <span class="social-left">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <span>Instagram</span>
+              </span>
+              <span class="social-right">
+                <span class="social-handle">@TheNiteshNagar</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow">2026</span> Nitesh Nagar. All rights reserved.</p>
+      <div class="footer-meta">
+        <span>Jodhpur, IN</span>
+        <span aria-hidden="true">·</span>
+        <span id="localTime" aria-label="Local time in Jodhpur, India">IST --:--</span>
+        <a href="#hero" class="back-to-top">
+          <span>Top</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Glass Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <div>
+          <p class="modal-eyebrow" id="modalEyebrow"></p>
+          <h2 class="modal-title" id="modalTitle"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <h3 class="modal-section-title">Key Highlights</h3>
+      <ul class="modal-highlights" id="modalHighlights"></ul>
+
+      <h3 class="modal-section-title">Stack</h3>
+      <div class="modal-tags" id="modalTags"></div>
+
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
 </body>
 
 </html>
